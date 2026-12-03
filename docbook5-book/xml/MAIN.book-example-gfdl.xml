@@ -42,9 +42,9 @@
     <dm:translation>yes</dm:translation>
    </dm:docmanager>
 
-   <meta name="title" its:translate="yes">title for SEO/social media, max. 55 chars (incl. whitespace), keep in sync with book title</meta>
+   <meta name="title" its:translate="yes">title for SEO/social media, 29-55 chars (incl. whitespace), keep in sync with book title</meta>
    <meta name="series" its:translate="no">Products &amp; Solutions</meta>
-   <meta name="description" its:translate="yes">short description, max. 155 chars (incl. whitespace), no full stop: How to perform task xyz</meta>
+   <meta name="description" its:translate="yes">short description, 120-155 chars (incl. whitespace), no full stop: How to perform task xyz</meta>
    <meta name="social-descr" its:translate="yes">ultrashort description for social media, max. 55 chars (incl. whitespace), no full stop: Perform task xyz</meta>
    <meta name="task" its:translate="no">
     <!--Used for the 'filter by task' tab on the index pages. Only a fixed set of values is currently supported.
@@ -56,7 +56,7 @@
     <!--see https://documentation.suse.com/style/current/html/style-guide-db/sec-smartdocs.html#sec-revhistory for instructions-->
     <revision><date>YYYY-MM-DD</date>
       <revdescription>
-        <!-- briefly sum up the major changes for the reader -->
+        <!-- briefly sum up the major changes for the reader, newest entry comes first in the list -->
         <para>
           Updated CONTENT, extended CONTENT, removed CONTENT
         </para>
