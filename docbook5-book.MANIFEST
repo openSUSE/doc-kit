@@ -17,7 +17,7 @@ initial(license-cc): xml/MAIN.book-example-cc.xml -> xml/MAIN.book-example.xml
 initial: xml/preface_example.xml
 initial: xml/cha_example_one.xml
 initial: xml/cha_example_two.xml
-initial: xml/app_example.xml
+initial: xml/gloss_example.xml
 
 initial: images/src/png/example.png
 
