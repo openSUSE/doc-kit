@@ -97,4 +97,6 @@
   <xi:include href="cha_example_two.xml"/>
  </part>
 
+ <xi:include href="app_example.xml"/>
+
 </book>
