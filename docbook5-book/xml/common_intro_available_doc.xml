@@ -23,6 +23,8 @@
   <revhistory>
    <revision>
     <date>2025-05-19</date>
+    <!--leave description empty and only update the date after you have modified the file,
+     details: https://documentation.suse.com/style/current/single-html/style-guide-db/index.html#sec-revinfo-->
     <revdescription>
      <para/>
     </revdescription>

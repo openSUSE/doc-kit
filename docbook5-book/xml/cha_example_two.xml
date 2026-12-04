@@ -14,7 +14,8 @@
 <chapter xml:id="cha-example-two" xml:lang="en"
  xmlns="http://docbook.org/ns/docbook" version="5.1"
  xmlns:xi="http://www.w3.org/2001/XInclude"
- xmlns:xlink="http://www.w3.org/1999/xlink">
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:its="http://www.w3.org/2005/11/its">
  <title>Chapter one</title>
  <info>
   <abstract>
@@ -26,9 +27,12 @@
    <dm:bugtracker></dm:bugtracker>
    <dm:translation>yes</dm:translation>
   </dm:docmanager>
+  <meta name="description" its:translate="yes">short description, 120-155 chars (incl. whitespace), no full stop: How to perform task xyz</meta>
   <revhistory xml:id="rh-cha-example-two">
    <revision>
     <date>YYYY-MM-DD</date>
+    <!--leave description empty and only update the date after you have modified the file,
+     details: https://documentation.suse.com/style/current/single-html/style-guide-db/index.html#sec-revinfo-->
     <revdescription>
      <para/>
     </revdescription>
