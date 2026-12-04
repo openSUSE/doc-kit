@@ -105,9 +105,7 @@
 <!-- Appendixes                                                            -->
 <!-- ===================================================================== -->
 
-
   <xi:include href="gloss_example.xml"/>
-
   <xi:include href="common_legal.xml"/>
 
 </book>
