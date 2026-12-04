@@ -101,7 +101,13 @@
   <xi:include href="cha_example_two.xml"/>
  </part>
 
-  <xi:include href="app_example.xml"/>
+ <!-- ===================================================================== -->
+<!-- Appendixes                                                            -->
+<!-- ===================================================================== -->
 
- <xi:include href="common_legal.xml"/>
+
+  <xi:include href="gloss_example.xml"/>
+
+  <xi:include href="common_legal.xml"/>
+
 </book>

@@ -14,14 +14,16 @@
 <appendix version="5.0" role="legal"
   xmlns="http://docbook.org/ns/docbook"
   xmlns:xi="http://www.w3.org/2001/XInclude"
-  xmlns:xlink="http://www.w3.org/1999/xlink">
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:its="http://www.w3.org/2005/11/its">
  <title>GNU licenses</title>
  <info>
   <dm:docmanager xmlns:dm="urn:x-suse:ns:docmanager">
    <dm:bugtracker></dm:bugtracker>
    <dm:translation>no</dm:translation>
   </dm:docmanager>
-  <revhistory>
+   <meta name="description" its:translate="yes">Read the GNU Free Documentation License terms for copying, modifying, distributing and publishing SUSE documentation in this appendix</meta>
+   <revhistory>
    <revision>
     <date>2022-01-28</date>
     <revdescription>
