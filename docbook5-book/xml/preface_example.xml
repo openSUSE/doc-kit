@@ -23,6 +23,8 @@
   <revhistory xml:id="rh-pre-example">
    <revision>
     <date>YYYY-MM-DD</date>
+    <!--leave description empty and only update the date after you have updated contents in the file,
+     details: https://documentation.suse.com/style/current/single-html/style-guide-db/index.html#sec-revinfo-->
     <revdescription>
      <para/>
     </revdescription>

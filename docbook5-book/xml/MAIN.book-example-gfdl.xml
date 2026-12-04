@@ -48,7 +48,7 @@
    <meta name="social-descr" its:translate="yes">ultrashort description for social media, max. 55 chars (incl. whitespace), no full stop: Perform task xyz</meta>
    <meta name="task" its:translate="no">
     <!--Used for the 'filter by task' tab on the index pages. Only a fixed set of values is currently supported.
-    You may define multiple entries here.-->
+    You may define multiple entries here (max. 5), each wrapped in <phrase/>-->
     <phrase></phrase>
    </meta>
 
@@ -73,6 +73,8 @@
    <revhistory xml:id="rh-part-one">
     <revision>
      <date>YYYY-MM-DD</date>
+     <!--leave description empty and only update the date after you have updated contents in the part,
+     details: https://documentation.suse.com/style/current/single-html/style-guide-db/index.html#sec-revinfo-->
      <revdescription>
       <para/>
      </revdescription>
@@ -88,6 +90,8 @@
    <revhistory xml:id="rh-part-two">
     <revision>
      <date>YYYY-MM-DD</date>
+     <!--leave description empty and only update the date after you have updated contents in the part,
+     details: https://documentation.suse.com/style/current/single-html/style-guide-db/index.html#sec-revinfo-->
      <revdescription>
       <para/>
      </revdescription>
