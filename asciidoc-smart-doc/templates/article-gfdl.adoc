@@ -3,6 +3,7 @@ include::../common/generic-attributes.adoc[]
 
 :experimental:
 :docinfo:
+:section-id-prefix: {empty}
 
 ifdef::env-github[]
 :imagesdir: ../images/
@@ -13,6 +14,8 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
+[abstract]
+--
 Create an AI-friendly introductory paragraph addressing user intent.
 - Start with an objective definition of the product/feature.
 - State the technical motivation or advantage.
@@ -23,18 +26,26 @@ prerequisites after the introductory paragraph.
 Abstract example:
 
 SSH keys serve as an authentication method that allows access to an encrypted connection between systems. Use SSH keys to automate logins without passwords and to enhance security against brute-force attacks.
+--
 
 *Prerequisites:*
 
 * Access to the local terminal
 * Permissions to modify the authorized keys on the remote server
 
+[#concept-example]
 include::../concepts/concept.adoc[leveloffset=+1]
 
+[#task-example]
+:section-id-prefix: example-prefix-
 :override-title: Modified title of the included section
+:override-abstract: Introductory text that you want to use instead of the one included in the topic file.
 include::../tasks/task.adoc[leveloffset=+1]
+:section-id-prefix: {empty}
 
+[#reference-example]
 include::../references/reference.adoc[leveloffset=+1]
+
 
 [appendix]
 include::../common/common_copyright_gfdl.adoc[]

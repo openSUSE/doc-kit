@@ -1,4 +1,3 @@
-[#reference-example]
 include::../common/generic-attributes.adoc[]
 // overridden title?
 ifdef::override-title[]
@@ -19,10 +18,8 @@ endif::[]
 :override-abstract!:
 :override-title!:
 
-:revdate: YYYY-MM-DD
-:page-revdate: {revdate}
 
-[#reference-example-section]
+[#{section-id-prefix}aif-uninstall-backup-reference-example-section]
 == Section title
 
 A paragraph of text.
