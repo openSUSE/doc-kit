@@ -13,17 +13,13 @@ endif::[]
 ifndef::override-abstract[]
 An introductory paragraph.
 endif::[]
-// section id prefix defined?
-ifndef::section-id-prefix[]
-:section-id-prefix: {empty}
-endif::[]
 
 // erase the flag for future overrides
 :override-abstract!:
 :override-title!:
 
 
-[#{section-id-prefix}aif-uninstall-backup]reference-example-section]
+[#{section-id-prefix}aif-uninstall-backup-reference-example-section]
 == Section title
 
 A paragraph of text.

@@ -13,10 +13,6 @@ endif::[]
 ifndef::override-abstract[]
 An introductory paragraph.
 endif::[]
-// section id prefix defined?
-ifndef::section-id-prefix[]
-:section-id-prefix: {empty}
-endif::[]
 
 // erase the flag for future overrides
 :override-abstract!:

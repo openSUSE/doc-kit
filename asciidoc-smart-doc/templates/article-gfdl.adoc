@@ -3,6 +3,7 @@ include::../common/generic-attributes.adoc[]
 
 :experimental:
 :docinfo:
+:section-id-prefix: {empty}
 
 ifdef::env-github[]
 :imagesdir: ../images/
@@ -38,10 +39,9 @@ include::../concepts/concept.adoc[leveloffset=+1]
 [#task-example]
 :section-id-prefix: example-prefix-
 :override-title: Modified title of the included section
-:override-abstract:
-  Introductory text that you want to use instead of the one included in the topic file.
+:override-abstract: Introductory text that you want to use instead of the one included in the topic file.
 include::../tasks/task.adoc[leveloffset=+1]
-:section-id-prefix!:
+:section-id-prefix: {empty}
 
 [#reference-example]
 include::../references/reference.adoc[leveloffset=+1]
