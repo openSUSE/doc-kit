@@ -20,7 +20,7 @@ endif::[]
 
 
 [#{section-id-prefix}task-example-introduction]
-.Introduction
+== Introduction
 
 A paragraph of text.
 
